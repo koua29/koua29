@@ -5,7 +5,7 @@
 I build small, self-contained tools, games and themes — mostly for the **[Bruce firmware](https://github.com/BruceDevices/firmware)** on the **LilyGO T-Embed CC1101**, plus a SunFounder **PiDog** robot, **Steam Deck / SteamOS** plugins, trading robots and desktop utilities. Everything runs on cheap, hackable hardware.
 
 <!--GITPULSE:START-->
-📊 **462** views (14d) · ⭐ **117** stars · 🍴 **5** forks · 👥 **10** followers · across **39** repos — _via [GitPulse](https://github.com/koua29/gitpulse), updated 2026-12-07_
+📊 **451** views (14d) · ⭐ **117** stars · 🍴 **5** forks · 👥 **10** followers · across **39** repos — _via [GitPulse](https://github.com/koua29/gitpulse), updated 2026-12-08_
 <!--GITPULSE:END-->
 
 ---
