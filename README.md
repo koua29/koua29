@@ -81,6 +81,11 @@ Defensive / authorized-testing tools, JS with picto UI.
 | [gitpulse](https://github.com/koua29/gitpulse) | Self-hosted GitHub traffic & popularity dashboard (powers the badge above) |
 | [leboncoin-mcp](https://github.com/koua29/leboncoin-mcp) | MCP server letting an AI agent search Leboncoin classifieds — 10x lighter on tokens |
 
+### 🛡️ Digital resilience
+| Repo | What it is |
+|---|---|
+| [resiliometre](https://github.com/koua29/resiliometre) | Résiliomètre — single-file web app to assess digital resilience against the aDRI IRN framework (no server, French UI) — [try it online](https://koua29.github.io/resiliometre/) |
+
 ## 🛒 Hackable hardware
 
 *Amazon affiliate links: if you buy through these links, the project earns a small commission at no extra cost to you.*

@@ -81,6 +81,11 @@ Outils défensifs / de test autorisé, en JS avec interface à pictos.
 | [gitpulse](https://github.com/koua29/gitpulse) | Tableau de bord auto-hébergé du trafic & de la popularité GitHub (alimente le badge ci-dessus) |
 | [leboncoin-mcp](https://github.com/koua29/leboncoin-mcp) | Serveur MCP permettant à un agent IA de chercher des annonces Leboncoin — 10× plus léger en tokens |
 
+### 🛡️ Résilience numérique
+| Dépôt | Ce que c'est |
+|---|---|
+| [resiliometre](https://github.com/koua29/resiliometre) | Résiliomètre — application web en un seul fichier pour évaluer la résilience numérique selon le référentiel IRN de l'aDRI (sans serveur) — [essayer en ligne](https://koua29.github.io/resiliometre/) |
+
 ## 🛒 Matériel bidouillable
 
 *Liens partenaires Amazon : si vous achetez via ces liens, le projet touche une petite commission, sans surcoût pour vous.*
